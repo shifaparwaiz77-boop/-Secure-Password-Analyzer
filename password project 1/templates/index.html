@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ShieldCheck - Password Analyzer</title>
+<link rel="stylesheet" href="{{url_for('static', filename='style.css') }}">
+    </head>
+    <boby>
+        <div class="continer">
+            <h2>ShieldCheck</h2>
+        <p class="subtitle">Secure Password Strength & Breach Analyzer</p>
+        </div class="input-group">
+        <input type="password" id="passwordInput"placeholder="Enter your password to text...">
+        <button id="toggleBtn" onclick="toggleVisibility()">Toggle</button>
+    </div class="container">
+    <h2> ShieldCheck</h2>
+    <p class="subtitle">Secure Password Strength & Breach Analyzer</title>
+        <link rel="stylesheet" herf="{{ url_for('static, filename=style.css')}}">
+    </head>
+    <body>
+    <div class="input-group">
+        <input type="password" id="passwordInput" placeholder="Enter your password to test...">
+        <button id="toggleBtn" onclick="toggleVisibility()">Toggle</button>
+</div>
+<button id="checkBtn" onclick="analyzePassword()">Analyze Security</button>
+<div id="results" class=""results-box hidden">
+<h3>Analysis Report</h3>
+<p><strong>Strength Rating:</strong> <span id="scoreText"></span></p>
+<div id="feedbackSection">
+<h4>Improvements Needed:</h4>
+<ul id="feedbacklist"></ul>
+</div>
+<hr>
+<h3>Breach Intelligence</h3>
+<p id="breachText"></p>
+</div>
+</div>
+<script src="{{ url_for('static',filename='script.js') }}"></script>
+</body>
+</html>
+
+
+
+
